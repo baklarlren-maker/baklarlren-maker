@@ -28,6 +28,7 @@
 - 🧵 **产业 × 科研 × AI 三向翻译（「清清课代表」`-IP`）**：15 年服装全链路（跟单理单 / 品牌采购设计 / 业务开发 / 材料研发与供应链管理）叠加纺织科学与工程在职研，用 AI 搭实用小工具并开源免费模板——**替你先学一步，笔记摊开给你看；懂布，也懂 AI。**
 - 🧠 **多智能体知识工程（Multi-Agent Knowledge OS）**：以 Markdown + Git 为唯一事实源（SSOT），打通 **GitHub + Obsidian + 飞书** 三端协同，用自动化门禁（Lint）确保 `raw/` 原件与 `wiki/` 提炼严格分离。
 - 🛰️ **开源情报与前沿科技人物研究（OSINT & Frontier Tech）**：围绕 SEC 监管申报解码、商业航天发射追踪与言行承诺核验，搭建低噪音、高可读的期刊化追踪流水线。
+- 🌌 **多维空间与宇宙地球数字孪生（Multi-Dimensional Space & Digital Twin）**：贯通从 0D 到无穷维的数学物理边界认知、146 个实测开源工具宝库、9 模块离线交互沙盒与真实天文/遥感数据实跑 MVP。
 - 🪐 **全球共创科幻长篇（Sci-Fi Worldbuilding）**：发起中英双语科幻连载项目《族群》（*Ethnos*），探索不同存在形式与文明尺度的叙事边界。
 
 ```mermaid
@@ -35,9 +36,11 @@ flowchart LR
     Core(("baklarlren-maker<br/>探索矩阵")) --> D["🧵 服装产业 × 纺织研 × AI<br/>清清课代表 · 懂布，也懂 AI"]
     Core --> A["🧠 AI Agent 与知识操作系统<br/>Raw/Wiki 分层 · Lint 门禁 · 三端同源"]
     Core --> B["🚀 前沿科技与开源情报 OSINT<br/>SEC 实测解码 · 航天追踪 · 言行账本"]
-    Core --> C["🪐 科幻世界观共创<br/>《族群》Ethnos · 中英双语连载"]
+    Core --> E["🌌 多维空间与宇宙地球孪生<br/>0D→∞D 沙盒 · Gaia 与珠峰 MVP"]
+    Core --> C["🪐 科幻世界观共创<br/>《族群》Ethnos · 四端同步连载"]
     D --> R0["-IP（免费模板与开源工具仓）"]
     B --> R1["Elon-Musk-AiLongMaSiKe-Intelligence-Vault"]
+    E --> R4["multidim-space-explorer"]
     C --> R2["ethnos-saga"]
     A -. 概念级脱敏沉淀 .-> R3["持续扩展：更多公开专题仓陆续上架"]
 ```
@@ -52,7 +55,8 @@ flowchart LR
 | :---: | :--- | :---: | :--- | :---: |
 | ⭐⭐⭐⭐⭐ | [**`-IP`（清清课代表公开资料仓）**](https://github.com/baklarlren-maker/-IP) | 服装产业 / AI 落地 | **懂布，也懂 AI**：含 **5 份零代码免费成品模板**（绿填灰锁保护公式 Excel BOM 母表、印染双灯对色卡、AI 安全卡、英文文献三步法）与 15 个零运维开源工具导航 | 🟢 持续更新 |
 | ⭐⭐⭐⭐⭐ | [**`Elon-Musk-AiLongMaSiKe-Intelligence-Vault`**](https://github.com/baklarlren-maker/Elon-Musk-AiLongMaSiKe-Intelligence-Vault) | 前沿科技 / OSINT | **三端同步样板间**：SEC XML 实测解码、星舰双回收追踪、五阶阅读路线图、阮一峰式观察周刊 + 177 库 API 核验宝典 | 🟢 持续日更 |
-| ⭐⭐⭐⭐⭐ | [**`ethnos-saga`**](https://github.com/baklarlren-maker/ethnos-saga) | 科幻文学 / 共创 | **《族群》(Ethnos)**：全球共创科幻长篇，聚焦万物存在形式与文明演化，中英双语周更连载 | 🟢 持续连载 |
+| ⭐⭐⭐⭐⭐ | [**`multidim-space-explorer`**](https://github.com/baklarlren-maker/multidim-space-explorer) | 宇宙 / 地球 / 高维探索 | **0D→∞D 维度实验室**：含维度认知手册、9 模块离线 HTML5 交互沙盒、4D 超立方体/珠峰 3D 卫星孪生/Gaia 3,500 恒星与黑洞光追三大实跑 MVP + 146 库实测宝典 | 🟢 持续更新 |
+| ⭐⭐⭐⭐⭐ | [**`ethnos-saga`**](https://github.com/baklarlren-maker/ethnos-saga) | 科幻世界观 / 前沿共创 | **《族群》(Ethnos) 四端同步样板间**：双世界 × 三大意识拓扑铁律 × 9 类存在 19 实体图谱、中英双语连载、每日震撼/每周认知边界 + 265 库实测 Excel | 🟢 持续连载 |
 <!-- FUTURE_REPOS_ANCHOR -->
 | ⭐⭐⭐ | *更多垂直公开仓（持续扩展中）* | 知识工程 / 工具 | 后续新立项公开专题仓将通过本仓 `scripts/add_public_repo.py` 持续并入本矩阵 | 🟡 持续扩容 |
 

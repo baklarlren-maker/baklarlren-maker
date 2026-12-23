@@ -18,7 +18,7 @@ def main() -> None:
     parser.add_argument("--domain", required=True, help="Domain label")
     parser.add_argument("--stars", type=int, default=4, choices=[3, 4, 5])
     parser.add_argument("--highlight", required=True, help="One-sentence highlight")
-    parser.add_argument("--stack", required=True, help="Real file/tech stack")
+    parser.add_argument("--status", default="🟢 持续更新", help="Current status label")
     args = parser.parse_args()
 
     readme = Path(__file__).resolve().parent.parent / "README.md"
@@ -28,8 +28,8 @@ def main() -> None:
     if args.repo in text:
         raise SystemExit(f"Repository {args.repo} already listed in README.md")
 
-    label = {5: "必读推荐", 4: "强推探索", 3: "精选归档"}[args.stars]
-    row = f"| **{'⭐' * args.stars} {label}** | [**`{args.repo}`**](https://github.com/{args.repo}) | {args.domain} | {args.highlight} | {args.stack} |"
+    short_name = args.repo.split("/")[-1]
+    row = f"| {'⭐' * args.stars} | [**`{short_name}`**](https://github.com/{args.repo}) | {args.domain} | {args.highlight} | {args.status} |"
     updated = text.replace(ANCHOR, f"{row}\n{ANCHOR}", 1)
     readme.write_text(updated, encoding="utf-8")
     print(f"[ADDED] {args.repo} -> {readme}")
